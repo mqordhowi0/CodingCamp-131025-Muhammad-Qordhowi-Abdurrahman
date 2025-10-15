@@ -1,0 +1,207 @@
+:root, html[data-theme="dark"] {
+    --bg-primary: #1A1A2E;
+    --bg-secondary: #16213E;
+    --bg-tertiary: #0F3460;
+    --accent-primary: #E94560;
+    --accent-secondary: #5372F0;
+    --text-primary: #FFFFFF;
+    --text-secondary: #a7a9be;
+    --success-color: #27ae60;
+    --border-color: rgba(255, 255, 255, 0.1);
+}
+
+html[data-theme="light"] {
+    --bg-primary: #F0F2F5; --bg-secondary: #FFFFFF; --bg-tertiary: #E4E6EB;
+    --accent-primary: #1877F2; --accent-secondary: #E94560; --text-primary: #050505;
+    --text-secondary: #65676B; --success-color: #27ae60; --border-color: #CED0D4;
+}
+
+html[data-theme="bumblebee"] {
+    --bg-primary: #f9d72f; --bg-secondary: #ffffff; --bg-tertiary: #f3f4f6;
+    --accent-primary: #565f56; --accent-secondary: #f9d72f; --text-primary: #1e293b;
+    --text-secondary: #475569; --success-color: #27ae60; --border-color: #e2e8f0;
+}
+
+html[data-theme="synthwave"] {
+    --bg-primary: #1a103c; --bg-secondary: #251d4c; --bg-tertiary: #3b2d69;
+    --accent-primary: #ff7ac6; --accent-secondary: #68e7f2; --text-primary: #ffffff;
+    --text-secondary: #b3a7d4; --success-color: #00ff00; --border-color: #4a3b80;
+}
+
+html[data-theme="dracula"] {
+    --bg-primary: #282a36; --bg-secondary: #383a59; --bg-tertiary: #44475a;
+    --accent-primary: #ff79c6; --accent-secondary: #bd93f9; --text-primary: #f8f8f2;
+    --text-secondary: #6272a4; --success-color: #50fa7b; --border-color: #6272a4;
+}
+
+html[data-theme="aqua"] {
+    --bg-primary: #0b1a2c; --bg-secondary: #10253f; --bg-tertiary: #19375e;
+    --accent-primary: #00e5ff; --accent-secondary: #ff4dff; --text-primary: #ffffff;
+    --text-secondary: #8cb5e3; --success-color: #00ff80; --border-color: #2a5a96;
+}
+
+html[data-theme="whyareyougay"] {
+    --bg-primary: #f7f7f7;
+    --bg-secondary: #ffffff;
+    --bg-tertiary: #f0f0f0;
+    --accent-primary: #FF0000;
+    --accent-secondary: #0000FF;
+    --text-primary: #2c3e50;
+    --text-secondary: #7f8c8d;
+    --success-color: #00FF00;
+    --border-color: #e0e0e0;
+}
+
+html[data-theme="whyareyougay"] body {
+    background: linear-gradient(120deg, #FF0000, #FFA500, #FFFF00, #00FF00, #0000FF, #4B0082, #8A2BE2);
+    background-size: 400% 400%;
+    animation: animate-rainbow-bg 10s ease infinite;
+}
+
+html[data-theme="whyareyougay"] header h1 {
+    background: linear-gradient(to right, #FF0000, #FFA500, #FFFF00, #00FF00, #0000FF, #4B0082, #8A2BE2, #FF0000);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: animate-rainbow-text 4s linear infinite;
+}
+
+html[data-theme="whyareyougay"] .todo-input,
+html[data-theme="whyareyougay"] .todo-date {
+    border: 2px solid transparent;
+    background-clip: padding-box;
+    position: relative;
+}
+html[data-theme="whyareyougay"] .todo-input:focus,
+html[data-theme="whyareyougay"] .todo-date:focus {
+    outline: none;
+}
+html[data-theme="whyareyougay"] .todo-input:focus,
+html[data-theme="whyareyougay"] .todo-date:focus {
+    animation: animate-rainbow-border 2s linear infinite;
+    border-image-slice: 1;
+    border-image-source: linear-gradient(to right, #FF0000, #FFA500, #FFFF00, #00FF00, #0000FF, #4B0082, #8A2BE2);
+}
+
+html[data-theme="whyareyougay"] .add-btn {
+    background: linear-gradient(120deg, #FF0000, #FFA500, #FFFF00, #00FF00, #0000FF, #4B0082, #8A2BE2);
+    background-size: 400% 400%;
+    animation: animate-rainbow-bg 10s ease infinite;
+    border: none;
+}
+
+html[data-theme="whyareyougay"] .todo { border-left: 5px solid; }
+html[data-theme="whyareyougay"] .todo:nth-child(7n+1) { border-left-color: #FF0000; }
+html[data-theme="whyareyougay"] .todo:nth-child(7n+2) { border-left-color: #FFA500; } 
+html[data-theme="whyareyougay"] .todo:nth-child(7n+3) { border-left-color: #FFFF00; }
+html[data-theme="whyareyougay"] .todo:nth-child(7n+4) { border-left-color: #00FF00; }
+html[data-theme="whyareyougay"] .todo:nth-child(7n+5) { border-left-color: #0000FF; }
+html[data-theme="whyareyougay"] .todo:nth-child(7n+6) { border-left-color: #4B0082; }
+html[data-theme="whyareyougay"] .todo:nth-child(7n+7) { border-left-color: #8A2BE2; }
+
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    background: var(--bg-primary); color: var(--text-primary);
+    font-family: 'Poppins', sans-serif; min-height: 100vh;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+header { text-align: center; padding: 2rem 1rem; }
+.app-container {
+    max-width: 800px; margin: 0 auto 2rem auto; padding: 2rem;
+    background-color: var(--bg-secondary); border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+.theme-switcher { position: fixed; top: 20px; right: 20px; z-index: 100; }
+.theme-toggle-btn {
+    width: 50px; height: 50px; border-radius: 50%; border: none;
+    background-color: var(--accent-primary); color: var(--text-primary);
+    font-size: 1.5rem; cursor: pointer; box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+.theme-panel {
+    position: absolute; top: 60px; right: 0; background: var(--bg-secondary);
+    border-radius: 8px; padding: 1rem; width: 150px; box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+    opacity: 0; visibility: hidden; transform: translateY(-10px); transition: all 0.2s ease;
+}
+.theme-panel.active { opacity: 1; visibility: visible; transform: translateY(0); }
+.theme-panel h4 { margin-bottom: 0.5rem; }
+.theme-list { list-style: none; }
+.theme-list li { padding: 0.5rem; cursor: pointer; border-radius: 5px; }
+.theme-list li:hover, .theme-list li.active { background-color: var(--bg-tertiary); }
+.stats-dashboard { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+.stat-card { background: var(--bg-tertiary); padding: 1rem; border-radius: 10px; text-align: center; }
+.stat-card p { font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 0.5rem; }
+.stat-card span { font-size: 2rem; font-weight: 700; }
+.progress-card span { font-size: 1rem; }
+.progress-bar-container { width: 100%; background-color: var(--bg-primary); border-radius: 10px; height: 10px; margin: 0.5rem 0; }
+.progress-bar { width: 0%; height: 100%; background-color: var(--success-color); border-radius: 10px; transition: width 0.5s ease; }
+.todo-form { display: flex; gap: 0.5rem; margin-bottom: 1.5rem; }
+.todo-input, .todo-date {
+    flex-grow: 1; padding: 0.8rem 1rem; border: 1px solid var(--border-color);
+    border-radius: 8px; background-color: var(--bg-tertiary); color: var(--text-primary); font-size: 1rem;
+}
+.todo-input:focus, .todo-date:focus { outline: none; border-color: var(--accent-secondary); }
+.add-btn {
+    padding: 0 1.2rem; border: none; border-radius: 8px; background-color: var(--accent-primary);
+    color: var(--text-primary); font-size: 1.2rem; cursor: pointer; flex-shrink: 0;
+}
+.todo-date::-webkit-calendar-picker-indicator { filter: invert(0.8); }
+.toolbar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+.search-container { position: relative; flex-grow: 1; }
+.search-container i { position: absolute; top: 50%; left: 15px; transform: translateY(-50%); color: var(--text-secondary); }
+#search-input {
+    width: 100%; background: var(--bg-tertiary); border: 1px solid var(--border-color); border-radius: 8px;
+    padding: 0.6rem 1rem 0.6rem 2.5rem; color: var(--text-primary);
+}
+.filter-options { display: flex; gap: 0.5rem; background-color: var(--bg-tertiary); padding: 0.4rem; border-radius: 8px; }
+.filter-btn {
+    padding: 0.3rem 1rem; border: none; border-radius: 6px; background-color: transparent;
+    color: var(--text-secondary); font-weight: 500; cursor: pointer; transition: all 0.3s ease;
+}
+.filter-btn.active { background-color: var(--accent-secondary); color: white; }
+.todo-header, .todo { display: grid; grid-template-columns: 3fr 1.5fr 1fr 1fr; align-items: center; padding: 0.5rem 1rem; }
+.todo-header {
+    margin-bottom: 0.5rem; color: var(--text-secondary); font-size: 0.8rem;
+    font-weight: 500; border-bottom: 1px solid var(--border-color);
+}
+.header-actions { text-align: center; }
+.todo-list { list-style: none; }
+.todo {
+    background-color: var(--bg-tertiary); margin-bottom: 0.5rem;
+    border-radius: 8px; transition: all 0.5s ease;
+}
+.todo.hidden { display: none; }
+.todo.fall { transform: translateY(8rem) rotateZ(10deg); opacity: 0; }
+.todo-item-text { word-break: break-word; }
+.todo-item-date { font-size: 0.9rem; color: var(--text-secondary); }
+.todo-status span {
+    padding: 0.2rem 0.5rem; border-radius: 12px; font-size: 0.8rem;
+    font-weight: 500; text-align: center; display: inline-block;
+}
+.status-pending { background-color: #f39c1233; color: #f39c12; }
+.status-completed { background-color: #27ae6033; color: #27ae60; }
+.todo-buttons { display: flex; justify-content: center; gap: 0.5rem; }
+.complete-btn, .delete-btn {
+    background: transparent; border: none; padding: 0.5rem; cursor: pointer;
+    font-size: 1.1rem; color: var(--text-secondary); transition: color 0.2s;
+}
+.complete-btn:hover { color: var(--success-color); }
+.delete-btn:hover { color: var(--accent-primary); }
+.todo.completed .todo-item-text { text-decoration: line-through; opacity: 0.6; }
+
+.empty-list-message { text-align: center; padding: 2rem; color: var(--text-secondary); }
+.empty-list-message i { font-size: 2rem; display: block; margin-bottom: 0.5rem; }
+
+
+@keyframes animate-rainbow-bg {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+@keyframes animate-rainbow-text {
+    to { background-position: 200% center; }
+}
+@keyframes animate-rainbow-border {
+    to { border-image-source: linear-gradient(to left, #FF0000, #FFA500, #FFFF00, #00FF00, #0000FF, #4B0082, #8A2BE2); }
+}
